@@ -1,8 +1,8 @@
 [
   {
     "name": "PK",
-    "q": "UPDATE devices SET id=2 WHERE id=1",
-    "errno": 1451
+    "q": "INSERT INTO zones(id,code,name) VALUES(1,'QA_PK','测试')",
+    "errno": 1062
   },
   {
     "name": "NOT NULL",

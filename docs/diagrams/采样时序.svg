@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="850" viewBox="0 0 1550 850"><rect width="100%" height="100%" fill="white"/><g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#122f40">
+<polyline points="150,100 150,804" fill="none" stroke="#a3b6bf" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="568,100 568,804" fill="none" stroke="#a3b6bf" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="980,100 980,804" fill="none" stroke="#a3b6bf" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1400,100 1400,804" fill="none" stroke="#a3b6bf" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="150,173 568,173" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="551.1470964671936,181.77380433528816 568,173" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="551.1470964671936,164.22619566471184 568,173" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="568,249 980,249" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="963.1470964671936,257.77380433528816 980,249" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="963.1470964671936,240.22619566471184 980,249" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="568,325 1400,325" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1383.1470964671937,333.77380433528816 1400,325" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1383.1470964671937,316.22619566471184 1400,325" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="568,401 1400,401" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1383.1470964671937,409.77380433528816 1400,401" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1383.1470964671937,392.22619566471184 1400,401" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1400,477 568,477" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="584.8529035328064,468.22619566471184 568,477" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="584.8529035328064,485.77380433528816 568,477" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="568,553 980,553" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="963.1470964671936,561.7738043352882 980,553" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="963.1470964671936,544.2261956647118 980,553" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="568,629 980,629" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="963.1470964671936,637.7738043352882 980,629" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="963.1470964671936,620.2261956647118 980,629" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="980,705 568,705" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="584.8529035328064,696.2261956647118 568,705" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="584.8529035328064,713.7738043352882 568,705" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="568,781 150,781" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="166.8529035328064,772.2261956647118 150,781" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="166.8529035328064,789.7738043352882 150,781" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<rect x="31.0" y="24.0" width="238" height="76" rx="6" fill="#e5f6ef" stroke="#117461" stroke-width="3"/>
+<text x="150" y="71.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">浏览器</text>
+<rect x="449.0" y="24.0" width="238" height="76" rx="6" fill="#e5f6ef" stroke="#117461" stroke-width="3"/>
+<text x="568" y="71.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">后端服务</text>
+<rect x="861.0" y="24.0" width="238" height="76" rx="6" fill="#e5f6ef" stroke="#117461" stroke-width="3"/>
+<text x="980" y="71.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">MySQL</text>
+<rect x="1281.0" y="24.0" width="238" height="76" rx="6" fill="#e5f6ef" stroke="#117461" stroke-width="3"/>
+<text x="1400" y="71.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">IoTDB</text>
+<rect x="186.5" y="126.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="359.0" y="154.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">提交时间与指标</text>
+<rect x="601.5" y="202.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="774.0" y="230.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">锁定设备，读取档案</text>
+<rect x="811.5" y="278.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="984.0" y="306.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">核查同一时刻的原值</text>
+<rect x="811.5" y="354.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="984.0" y="382.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">对齐写入 insertTablet</text>
+<rect x="811.5" y="430.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="984.0" y="458.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">写入结果</text>
+<rect x="601.5" y="506.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="774.0" y="534.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">读取任务，检查重复</text>
+<rect x="601.5" y="582.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="774.0" y="610.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">越限时写告警与首事件</text>
+<rect x="601.5" y="658.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="774.0" y="686.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">提交成功或整体回滚</text>
+<rect x="186.5" y="734.0" width="345" height="40" rx="1" fill="white" stroke="none" stroke-width="3"/>
+<text x="359.0" y="762.4" font-size="24" font-weight="400" fill="#142e41" text-decoration="none">返回结果或重试提示</text>
+</g></svg>

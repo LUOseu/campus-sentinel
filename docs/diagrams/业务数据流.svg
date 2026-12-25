@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="790" viewBox="0 0 1600 790"><rect width="100%" height="100%" fill="white"/><g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#122f40">
+<polyline points="1198,82 1562,82" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="1198,170 1562,170" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="1198,336 1562,336" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="1198,424 1562,424" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="1198,594 1562,594" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="1198,682 1562,682" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="260,126 503,126" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="486.1470964671936,134.77380433528816 503,126" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="486.1470964671936,117.22619566471182 503,126" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="809,126 1198,126" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1181.1470964671937,134.77380433528816 1198,126" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1181.1470964671937,117.22619566471182 1198,126" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="260,380 503,380" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="486.1470964671936,388.77380433528816 503,380" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="486.1470964671936,371.22619566471184 503,380" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="809,380 1198,380" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1181.1470964671937,388.77380433528816 1198,380" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1181.1470964671937,371.22619566471184 1198,380" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="260,638 503,638" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="486.1470964671936,646.7738043352882 503,638" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="486.1470964671936,629.2261956647118 503,638" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="809,638 1198,638" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1181.1470964671937,646.7738043352882 1198,638" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1181.1470964671937,629.2261956647118 1198,638" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1380,170 1380,232 656,232" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="656,232 656,332" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="647.2261956647118,315.1470964671936 656,332" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="664.7738043352882,315.1470964671936 656,332" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="726,428 726,503 1380,503" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="1380,503 1380,594" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1371.226195664712,577.1470964671936 1380,594" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1388.773804335288,577.1470964671936 1380,594" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="656,686 656,745 140,745" fill="none" stroke="#5a7282" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="140,745 140,684" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="148.77380433528816,700.8529035328064 140,684" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="131.22619566471184,700.8529035328064 140,684" fill="none" stroke="#5a7282" stroke-width="4" stroke-linejoin="round"/>
+<rect x="20.0" y="80.0" width="240" height="92" rx="1" fill="#f1f6fa" stroke="#7292a1" stroke-width="3"/>
+<text x="140" y="135.1" font-size="26" font-weight="600" fill="#142e41" text-decoration="none">管理人员</text>
+<rect x="20.0" y="334.0" width="240" height="92" rx="1" fill="#f1f6fa" stroke="#7292a1" stroke-width="3"/>
+<text x="140" y="389.1" font-size="26" font-weight="600" fill="#142e41" text-decoration="none">上报人员</text>
+<rect x="20.0" y="592.0" width="240" height="92" rx="1" fill="#f1f6fa" stroke="#7292a1" stroke-width="3"/>
+<text x="140" y="647.1" font-size="26" font-weight="600" fill="#142e41" text-decoration="none">运维人员</text>
+<rect x="503.0" y="78.0" width="306" height="96" rx="48" fill="#e1f6ef" stroke="#23796d" stroke-width="3"/>
+<text x="656" y="135.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">1.0   配置监测</text>
+<rect x="503.0" y="332.0" width="306" height="96" rx="48" fill="#e1f6ef" stroke="#23796d" stroke-width="3"/>
+<text x="656" y="389.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">2.0   校验与判级</text>
+<rect x="503.0" y="590.0" width="306" height="96" rx="48" fill="#e1f6ef" stroke="#23796d" stroke-width="3"/>
+<text x="656" y="647.8" font-size="28" font-weight="600" fill="#142e41" text-decoration="none">3.0   处理异常</text>
+<text x="1380" y="134.75" font-size="25" font-weight="600" fill="#142e41" text-decoration="none">D1　设备与任务</text>
+<text x="1380" y="388.75" font-size="25" font-weight="600" fill="#142e41" text-decoration="none">D2　对齐读数</text>
+<text x="1380" y="646.75" font-size="25" font-weight="600" fill="#142e41" text-decoration="none">D3　告警、事件与工单</text>
+<text x="381" y="101.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">档案与阈值</text>
+<text x="1003" y="101.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">配置记录</text>
+<text x="381" y="355.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">设备编码与读数</text>
+<text x="1003" y="355.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">时序样本</text>
+<text x="381" y="613.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">确认、派单、结果</text>
+<text x="1003" y="613.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">状态与历史</text>
+<text x="1020" y="219.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">启用任务与设备状态</text>
+<text x="1065" y="487.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">越限证据与首条事件</text>
+<text x="397" y="732.05" font-size="23" font-weight="400" fill="#142e41" text-decoration="none">处理回执</text>
+</g></svg>

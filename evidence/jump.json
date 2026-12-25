@@ -1,0 +1,38 @@
+{
+  "method": "POST /api/alert",
+  "request": {
+    "id": 120,
+    "action": "resolve",
+    "note": "越级测试"
+  },
+  "response": {
+    "status": 409,
+    "data": {
+      "error": "请先确认告警，再提交解决结果"
+    }
+  },
+  "before": [
+    {
+      "id": 311,
+      "alert_id": 120,
+      "from_status": null,
+      "to_status": "OPEN",
+      "actor_user_id": null,
+      "note": "系统检测到越限",
+      "occurred_at": "2026-12-24T08:50:00.000Z",
+      "display_name": null
+    }
+  ],
+  "after": [
+    {
+      "id": 311,
+      "alert_id": 120,
+      "from_status": null,
+      "to_status": "OPEN",
+      "actor_user_id": null,
+      "note": "系统检测到越限",
+      "occurred_at": "2026-12-24T08:50:00.000Z",
+      "display_name": null
+    }
+  ]
+}

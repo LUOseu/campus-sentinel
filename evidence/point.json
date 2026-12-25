@@ -1,0 +1,23 @@
+{
+  "code": "HC_LAB07",
+  "latest": {
+    "temperature": {
+      "time": 1798179094000,
+      "value": 45.75
+    },
+    "online": {
+      "time": 1798179094000,
+      "value": true
+    }
+  },
+  "avg": 45.75,
+  "max": 45.75,
+  "min": 45.75,
+  "count": 1,
+  "points": [
+    {
+      "time": 1798179094000,
+      "value": 45.75
+    }
+  ]
+}

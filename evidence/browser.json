@@ -1,0 +1,138 @@
+{
+  "time": "2026-12-25T06:11:26.024Z",
+  "version": "159.0.8154.113",
+  "normalErrors": [],
+  "expected": [
+    "http://127.0.0.1:3100/api/remove 409",
+    "Failed to load resource: the server responded with a status of 409 (Conflict)",
+    "http://127.0.0.1:3100/api/task 400",
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+  ],
+  "screens": [
+    "00-login",
+    "01-overview",
+    "22-mobile-overview",
+    "13-Q1",
+    "14-Q2",
+    "15-Q3",
+    "16-Q4",
+    "17-Q5",
+    "21-permissions",
+    "07-series",
+    "22-mobile-series",
+    "03-protected",
+    "02-device",
+    "05-invalid",
+    "04-task",
+    "06-write",
+    "08-alert",
+    "09-ack",
+    "10-resolved",
+    "12a-pending",
+    "12b-assigned",
+    "12c-progress",
+    "12d-completed",
+    "22-mobile-orders"
+  ],
+  "widths": {
+    "00-login": [
+      1440,
+      1440
+    ],
+    "01-overview": [
+      1440,
+      1440
+    ],
+    "22-mobile-overview": [
+      375,
+      375
+    ],
+    "13-Q1": [
+      1440,
+      1440
+    ],
+    "14-Q2": [
+      1440,
+      1440
+    ],
+    "15-Q3": [
+      1440,
+      1440
+    ],
+    "16-Q4": [
+      1440,
+      1440
+    ],
+    "17-Q5": [
+      1440,
+      1440
+    ],
+    "21-permissions": [
+      1440,
+      1440
+    ],
+    "07-series": [
+      1440,
+      1440
+    ],
+    "22-mobile-series": [
+      375,
+      375
+    ],
+    "03-protected": [
+      1440,
+      1440
+    ],
+    "02-device": [
+      1440,
+      1440
+    ],
+    "05-invalid": [
+      1440,
+      1440
+    ],
+    "04-task": [
+      1440,
+      1440
+    ],
+    "06-write": [
+      1440,
+      1440
+    ],
+    "08-alert": [
+      1440,
+      1440
+    ],
+    "09-ack": [
+      1440,
+      1440
+    ],
+    "10-resolved": [
+      1440,
+      1440
+    ],
+    "12a-pending": [
+      1440,
+      1440
+    ],
+    "12b-assigned": [
+      1440,
+      1440
+    ],
+    "12c-progress": [
+      1440,
+      1440
+    ],
+    "12d-completed": [
+      1440,
+      1440
+    ],
+    "22-mobile-orders": [
+      375,
+      375
+    ]
+  },
+  "device": "HC_LAB07",
+  "export": "Q2.csv",
+  "complete": true
+}
