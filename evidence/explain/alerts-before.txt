@@ -1,0 +1,19 @@
+{
+  "query": "SELECT * FROM alerts WHERE status='OPEN' ORDER BY reading_time DESC LIMIT 10",
+  "plan": [
+    {
+      "id": 1,
+      "select_type": "SIMPLE",
+      "table": "alerts",
+      "partitions": null,
+      "type": "ALL",
+      "possible_keys": null,
+      "key": null,
+      "key_len": null,
+      "ref": null,
+      "rows": 120,
+      "filtered": 10,
+      "Extra": "Using where; Using filesort"
+    }
+  ]
+}

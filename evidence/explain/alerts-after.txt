@@ -1,0 +1,19 @@
+{
+  "query": "SELECT * FROM alerts WHERE status='OPEN' ORDER BY reading_time DESC LIMIT 10",
+  "plan": [
+    {
+      "id": 1,
+      "select_type": "SIMPLE",
+      "table": "alerts",
+      "partitions": null,
+      "type": "ref",
+      "possible_keys": "ix_status_time",
+      "key": "ix_status_time",
+      "key_len": "82",
+      "ref": "const",
+      "rows": 18,
+      "filtered": 100,
+      "Extra": "Backward index scan"
+    }
+  ]
+}

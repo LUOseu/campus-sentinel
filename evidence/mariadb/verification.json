@@ -1,0 +1,107 @@
+{
+  "time": "2026-12-25T06:04:04.690Z",
+  "tests": [
+    {
+      "name": "七表计数及状态投影",
+      "pass": true,
+      "actual": {
+        "zones": 6,
+        "users": 8,
+        "devices": 24,
+        "monitor_tasks": 36,
+        "alerts": 120,
+        "alert_events": 311,
+        "maintenance_orders": 30,
+        "status": [
+          {
+            "status": "ACKNOWLEDGED",
+            "n": 13
+          },
+          {
+            "status": "OPEN",
+            "n": 18
+          },
+          {
+            "status": "RESOLVED",
+            "n": 89
+          }
+        ],
+        "life": [
+          {
+            "lifecycle_status": "ACTIVE",
+            "n": 21
+          },
+          {
+            "lifecycle_status": "MAINTENANCE",
+            "n": 2
+          },
+          {
+            "lifecycle_status": "RETIRED",
+            "n": 1
+          }
+        ],
+        "tasks_enabled": 35
+      }
+    },
+    {
+      "name": "三账号授权与拒绝",
+      "pass": true
+    },
+    {
+      "name": "数据库约束拒绝",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "name": "Q1–Q5 与独立 SQL、三个视图一致",
+      "pass": true,
+      "actual": [
+        31,
+        6,
+        24,
+        4,
+        5
+      ]
+    }
+  ],
+  "mysql": "11.4.14-MariaDB",
+  "counts": {
+    "zones": 6,
+    "users": 8,
+    "devices": 24,
+    "monitor_tasks": 36,
+    "alerts": 120,
+    "alert_events": 311,
+    "maintenance_orders": 30,
+    "status": [
+      {
+        "status": "ACKNOWLEDGED",
+        "n": 13
+      },
+      {
+        "status": "OPEN",
+        "n": 18
+      },
+      {
+        "status": "RESOLVED",
+        "n": 89
+      }
+    ],
+    "life": [
+      {
+        "lifecycle_status": "ACTIVE",
+        "n": 21
+      },
+      {
+        "lifecycle_status": "MAINTENANCE",
+        "n": 2
+      },
+      {
+        "lifecycle_status": "RETIRED",
+        "n": 1
+      }
+    ],
+    "tasks_enabled": 35
+  },
+  "completed": true
+}

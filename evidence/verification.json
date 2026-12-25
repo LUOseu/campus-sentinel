@@ -1,0 +1,218 @@
+{
+  "time": "2026-12-25T06:04:04.019Z",
+  "tests": [
+    {
+      "name": "七表计数及状态投影",
+      "pass": true,
+      "actual": {
+        "zones": 6,
+        "users": 8,
+        "devices": 24,
+        "monitor_tasks": 36,
+        "alerts": 120,
+        "alert_events": 311,
+        "maintenance_orders": 30,
+        "status": [
+          {
+            "status": "ACKNOWLEDGED",
+            "n": 13
+          },
+          {
+            "status": "OPEN",
+            "n": 18
+          },
+          {
+            "status": "RESOLVED",
+            "n": 89
+          }
+        ],
+        "life": [
+          {
+            "lifecycle_status": "ACTIVE",
+            "n": 21
+          },
+          {
+            "lifecycle_status": "MAINTENANCE",
+            "n": 2
+          },
+          {
+            "lifecycle_status": "RETIRED",
+            "n": 1
+          }
+        ],
+        "tasks_enabled": 35
+      }
+    },
+    {
+      "name": "三账号授权与拒绝",
+      "pass": true
+    },
+    {
+      "name": "数据库约束拒绝",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "name": "Q1–Q5 与独立 SQL、三个视图一致",
+      "pass": true,
+      "actual": [
+        31,
+        6,
+        24,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "24 台对齐数据、120 条告警逐点比对",
+      "pass": true,
+      "actual": {
+        "measurements": 144,
+        "counts": {
+          "HC_001": 2016,
+          "HC_002": 2016,
+          "HC_003": 2016,
+          "HC_004": 2016,
+          "HC_005": 2016,
+          "HC_006": 2016,
+          "HC_007": 2016,
+          "HC_008": 2016,
+          "HC_009": 2016,
+          "HC_010": 2016,
+          "HC_011": 2016,
+          "HC_012": 2016,
+          "HC_013": 2016,
+          "HC_014": 2016,
+          "HC_015": 2016,
+          "HC_016": 2016,
+          "HC_017": 2016,
+          "HC_018": 2016,
+          "HC_019": 2016,
+          "HC_020": 2016,
+          "HC_021": 2016,
+          "HC_022": 2016,
+          "HC_023": 2016,
+          "HC_024": 2016
+        },
+        "total": 48384,
+        "online": 21,
+        "matchedAlerts": 120
+      }
+    },
+    {
+      "name": "设备与任务 CRUD、历史保护、角色限制",
+      "pass": true
+    },
+    {
+      "name": "IoTDB 不可用与跨库部分失败",
+      "pass": true
+    },
+    {
+      "name": "重试幂等、跳级、事件回滚、并发确认、工单流转及越权",
+      "pass": true,
+      "actual": {
+        "afterFailure": {
+          "status": "OPEN",
+          "events": 1
+        },
+        "concurrent": [
+          "fulfilled",
+          "rejected"
+        ],
+        "timeline": [
+          "OPEN",
+          "ACKNOWLEDGED",
+          "RESOLVED"
+        ],
+        "order": "COMPLETED",
+        "point": {
+          "time": 1798128300000,
+          "value": 47.625
+        }
+      }
+    },
+    {
+      "name": "清理后复核",
+      "pass": true,
+      "actual": {
+        "zones": 6,
+        "users": 8,
+        "devices": 24,
+        "monitor_tasks": 36,
+        "alerts": 120,
+        "alert_events": 311,
+        "maintenance_orders": 30,
+        "status": [
+          {
+            "status": "ACKNOWLEDGED",
+            "n": 13
+          },
+          {
+            "status": "OPEN",
+            "n": 18
+          },
+          {
+            "status": "RESOLVED",
+            "n": 89
+          }
+        ],
+        "life": [
+          {
+            "lifecycle_status": "ACTIVE",
+            "n": 21
+          },
+          {
+            "lifecycle_status": "MAINTENANCE",
+            "n": 2
+          },
+          {
+            "lifecycle_status": "RETIRED",
+            "n": 1
+          }
+        ],
+        "tasks_enabled": 35
+      }
+    }
+  ],
+  "mysql": "8.4.13",
+  "counts": {
+    "zones": 6,
+    "users": 8,
+    "devices": 24,
+    "monitor_tasks": 36,
+    "alerts": 120,
+    "alert_events": 311,
+    "maintenance_orders": 30,
+    "status": [
+      {
+        "status": "ACKNOWLEDGED",
+        "n": 13
+      },
+      {
+        "status": "OPEN",
+        "n": 18
+      },
+      {
+        "status": "RESOLVED",
+        "n": 89
+      }
+    ],
+    "life": [
+      {
+        "lifecycle_status": "ACTIVE",
+        "n": 21
+      },
+      {
+        "lifecycle_status": "MAINTENANCE",
+        "n": 2
+      },
+      {
+        "lifecycle_status": "RETIRED",
+        "n": 1
+      }
+    ],
+    "tasks_enabled": 35
+  },
+  "iotdb": "2.0.12",
+  "completed": true
+}

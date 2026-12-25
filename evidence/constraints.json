@@ -1,0 +1,77 @@
+[
+  {
+    "name": "PK",
+    "q": "UPDATE devices SET id=2 WHERE id=1",
+    "errno": 1451
+  },
+  {
+    "name": "NOT NULL",
+    "q": "UPDATE devices SET device_name=NULL WHERE id=1",
+    "errno": 1048
+  },
+  {
+    "name": "UNIQUE",
+    "q": "UPDATE devices SET device_code='HC_002' WHERE id=1",
+    "errno": 1062
+  },
+  {
+    "name": "FK",
+    "q": "UPDATE devices SET zone_id=987654 WHERE id=1",
+    "errno": 1452
+  },
+  {
+    "name": "重复指标",
+    "q": "UPDATE monitor_tasks SET metric='humidity' WHERE id=1",
+    "errno": 1062
+  },
+  {
+    "name": "重复读数",
+    "q": "INSERT INTO alerts(alert_code,task_id,reading_time,reading_value,severity,message) SELECT 'QA_FALSE',task_id,reading_time,reading_value,severity,message FROM alerts WHERE id=1",
+    "errno": 1062
+  },
+  {
+    "name": "历史设备",
+    "q": "DELETE FROM devices WHERE id=1",
+    "errno": 1451
+  },
+  {
+    "name": "历史任务",
+    "q": "DELETE FROM monitor_tasks WHERE id=(SELECT task_id FROM alerts WHERE id=1)",
+    "errno": 1451
+  },
+  {
+    "name": "阈值或间隔",
+    "q": "UPDATE monitor_tasks SET warning_min=60 WHERE id=1",
+    "errno": 3819
+  },
+  {
+    "name": "阈值或间隔",
+    "q": "UPDATE monitor_tasks SET critical_min=11 WHERE id=1",
+    "errno": 3819
+  },
+  {
+    "name": "阈值或间隔",
+    "q": "UPDATE monitor_tasks SET critical_max=30 WHERE id=1",
+    "errno": 3819
+  },
+  {
+    "name": "阈值或间隔",
+    "q": "UPDATE monitor_tasks SET warning_max=NULL,warning_min=NULL,critical_min=NULL,critical_max=NULL WHERE id=1",
+    "errno": 3819
+  },
+  {
+    "name": "阈值或间隔",
+    "q": "UPDATE monitor_tasks SET sample_interval_seconds=0 WHERE id=1",
+    "errno": 3819
+  },
+  {
+    "name": "工单缺结果",
+    "q": "UPDATE maintenance_orders SET status='COMPLETED' WHERE status='PENDING'",
+    "errno": 3819
+  },
+  {
+    "name": "跳级事件",
+    "q": "INSERT INTO alert_events(alert_id,from_status,to_status,actor_user_id) VALUES(120,'OPEN','RESOLVED',2)",
+    "errno": 3819
+  }
+]

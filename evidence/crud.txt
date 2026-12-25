@@ -1,0 +1,21 @@
+[
+  [
+    {
+      "device_code": "DEMO_TEMP",
+      "device_name": "测试仪",
+      "warning_max": 32
+    }
+  ],
+  [
+    {
+      "device_code": "DEMO_TEMP",
+      "device_name": "校准仪",
+      "warning_max": 35
+    }
+  ],
+  [
+    {
+      "remaining": 0
+    }
+  ]
+]

@@ -1,0 +1,5 @@
+ALLOW  SELECT COUNT(*) AS n FROM v_alert_worklist  [{"n":31}]
+ALLOW  SELECT COUNT(*) AS n FROM v_zone_alert_summary  [{"n":6}]
+ALLOW  SELECT COUNT(*) AS n FROM v_device_monitoring_coverage  [{"n":24}]
+DENY   SELECT id FROM users LIMIT 1  ER_TABLEACCESS_DENIED_ERROR (1142)
+DENY   INSERT INTO devices(zone_id,device_code,device_name,device_type) VALUES(1,'QA_NO','测试','传感器')  ER_TABLEACCESS_DENIED_ERROR (1142)

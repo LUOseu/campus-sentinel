@@ -1,0 +1,38 @@
+{
+  "zones": 6,
+  "users": 8,
+  "devices": 24,
+  "monitor_tasks": 36,
+  "alerts": 120,
+  "alert_events": 311,
+  "maintenance_orders": 30,
+  "status": [
+    {
+      "status": "ACKNOWLEDGED",
+      "n": 13
+    },
+    {
+      "status": "OPEN",
+      "n": 18
+    },
+    {
+      "status": "RESOLVED",
+      "n": 89
+    }
+  ],
+  "life": [
+    {
+      "lifecycle_status": "ACTIVE",
+      "n": 21
+    },
+    {
+      "lifecycle_status": "MAINTENANCE",
+      "n": 2
+    },
+    {
+      "lifecycle_status": "RETIRED",
+      "n": 1
+    }
+  ],
+  "tasks_enabled": 35
+}

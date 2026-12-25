@@ -1,0 +1,19 @@
+{
+  "query": "SELECT * FROM maintenance_orders WHERE assignee_id=4 AND status='ASSIGNED' ORDER BY due_at LIMIT 10",
+  "plan": [
+    {
+      "id": 1,
+      "select_type": "SIMPLE",
+      "table": "maintenance_orders",
+      "partitions": null,
+      "type": "ref",
+      "possible_keys": "ix_assignee_queue",
+      "key": "ix_assignee_queue",
+      "key_len": "91",
+      "ref": "const,const",
+      "rows": 2,
+      "filtered": 100,
+      "Extra": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+-- 仅限隔离的本地课程库。部署前替换示例密码。已有账号时停止，防止沿用旧授权。
+CREATE USER 'campus_admin'@'localhost' IDENTIFIED BY 'DemoAdm!26_Local';
+CREATE USER 'campus_app'@'localhost' IDENTIFIED BY 'DemoApp!26_Local';
+CREATE USER 'campus_viewer'@'localhost' IDENTIFIED BY 'DemoSee!26_Local';
+GRANT ALL PRIVILEGES ON campus.* TO 'campus_admin'@'localhost' WITH GRANT OPTION;
+GRANT SELECT,INSERT,UPDATE,DELETE ON campus.devices TO 'campus_app'@'localhost';
+GRANT SELECT,INSERT,UPDATE,DELETE ON campus.monitor_tasks TO 'campus_app'@'localhost';
+GRANT SELECT,INSERT,UPDATE ON campus.users TO 'campus_app'@'localhost';
+GRANT SELECT,INSERT,UPDATE ON campus.zones TO 'campus_app'@'localhost';
+GRANT SELECT,INSERT,UPDATE(status,updated_at) ON campus.alerts TO 'campus_app'@'localhost';
+GRANT SELECT,INSERT ON campus.alert_events TO 'campus_app'@'localhost';
+GRANT SELECT,INSERT,UPDATE ON campus.maintenance_orders TO 'campus_app'@'localhost';
+GRANT SELECT ON campus.v_alert_worklist TO 'campus_app'@'localhost';
+GRANT SELECT ON campus.v_zone_alert_summary TO 'campus_app'@'localhost';
+GRANT SELECT ON campus.v_device_monitoring_coverage TO 'campus_app'@'localhost';
+GRANT SELECT ON campus.v_alert_worklist TO 'campus_viewer'@'localhost';
+REVOKE SELECT ON campus.v_alert_worklist FROM 'campus_viewer'@'localhost';
+GRANT SELECT ON campus.v_alert_worklist TO 'campus_viewer'@'localhost';
+GRANT SELECT ON campus.v_zone_alert_summary TO 'campus_viewer'@'localhost';
+GRANT SELECT ON campus.v_device_monitoring_coverage TO 'campus_viewer'@'localhost';

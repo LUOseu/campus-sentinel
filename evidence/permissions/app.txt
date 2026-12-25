@@ -1,0 +1,5 @@
+ALLOW  UPDATE devices SET device_name=device_name WHERE id=1  {"fieldCount":0,"affectedRows":1,"insertId":0,"info":"Rows matched: 1  Changed: 0  Warnings: 0","serverStatus":3,"warningStatus":0,"changedRows":0}
+DENY   DELETE FROM alerts WHERE id=1  ER_TABLEACCESS_DENIED_ERROR (1142)
+DENY   DELETE FROM alert_events WHERE id=1  ER_TABLEACCESS_DENIED_ERROR (1142)
+DENY   UPDATE alert_events SET note='x' WHERE id=1  ER_TABLEACCESS_DENIED_ERROR (1142)
+DENY   DELETE FROM maintenance_orders WHERE id=1  ER_TABLEACCESS_DENIED_ERROR (1142)

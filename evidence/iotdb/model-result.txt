@@ -1,0 +1,25 @@
+{'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_001 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_002 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_003 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_004 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_005 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_006 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_007 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_008 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_009 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_010 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_011 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_012 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_013 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_014 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_015 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_016 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_017 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_018 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_019 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_020 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_021 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_022 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_023 {'code': 200, 'message': 'SUCCESS_STATUS'}
+HC_024 {'code': 200, 'message': 'SUCCESS_STATUS'}

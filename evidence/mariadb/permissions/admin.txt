@@ -1,0 +1,1 @@
+ALLOW  SELECT COUNT(*) AS n FROM users  [{"n":8}]

@@ -1,0 +1,41 @@
+{
+ "name": "campus-sentinel",
+ "version": "1.0.0",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "concurrently -k \"tsx watch api/index.ts\" \"vite\"",
+  "start": "tsx api/index.ts",
+  "check": "tsc --noEmit",
+  "build": "npm run check && vite build",
+  "test": "tsx --test tests/*.test.ts",
+  "init": "tsx scripts/init.ts && python3 sql/iotdb/02_seed.py",
+  "verify": "tsx scripts/verify.ts",
+  "browser": "tsx tests/browser.ts"
+ },
+ "dependencies": {
+  "@hono/node-server": "^2.2.0",
+  "bcryptjs": "^3.0.3",
+  "dotenv": "^18.0.10",
+  "hono": "^4.13.28",
+  "lucide-react": "^1.96.0",
+  "mysql2": "^3.27.0",
+  "react": "^19.3.1",
+  "react-dom": "^19.3.1",
+  "react-is": "^19.3.1",
+  "recharts": "^3.11.3",
+  "tsx": "^4.23.16",
+  "zod": "^4.6.7"
+ },
+ "devDependencies": {
+  "@types/node": "^22.20.8",
+  "@types/react": "^19.3.4",
+  "@types/react-dom": "^19.3.0",
+  "@vitejs/plugin-react": "^4.7.0",
+  "concurrently": "^10.1.0",
+  "playwright": "^1.58.2",
+  "prettier": "^3.10.3",
+  "typescript": "^5.9.3",
+  "vite": "^6.4.6"
+ }
+}

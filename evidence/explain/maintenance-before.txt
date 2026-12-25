@@ -1,0 +1,19 @@
+{
+  "query": "SELECT * FROM maintenance_orders WHERE assignee_id=4 AND status='ASSIGNED' ORDER BY due_at LIMIT 10",
+  "plan": [
+    {
+      "id": 1,
+      "select_type": "SIMPLE",
+      "table": "maintenance_orders",
+      "partitions": null,
+      "type": "ref",
+      "possible_keys": "assignee_id",
+      "key": "assignee_id",
+      "key_len": "9",
+      "ref": "const",
+      "rows": 8,
+      "filtered": 10,
+      "Extra": "Using where; Using filesort"
+    }
+  ]
+}
